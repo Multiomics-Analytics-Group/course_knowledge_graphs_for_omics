@@ -1,0 +1,11 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+# notebook outputs and caches
+kg_omics_results/
+# OS / Office
+.DS_Store
+~$*
