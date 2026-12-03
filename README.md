@@ -8,6 +8,8 @@ Omics experiments measure thousands of molecules at once, but a table of numbers
 
 This 2-hour module is part of the DTU course **27200 Data-driven Bioengineering**. It combines a 1-hour lecture with a 1-hour hands-on session in which you build a knowledge graph from real proteomics and metabolomics data and use its structure to answer biological questions. The practical runs in **Google Colab**: no local installation is required.
 
+The module builds on our course [**Multi-omics Data Analysis**](https://github.com/Multiomics-Analytics-Group/course_multi-omics_analysis), which uses the same sepsis cohort and was the reference for this module's structure and notebooks.
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Multiomics-Analytics-Group/course_knowledge_graphs_for_omics/blob/main/notebooks/KG_omics_practical.ipynb)
 
 ## Keywords
@@ -106,11 +108,11 @@ course_knowledge_graphs_for_omics/
 
 ### Related courses
 
-- [Multi-omics Data Analysis](https://github.com/Multiomics-Analytics-Group/course_multi-omics_analysis): proteomics, metabolomics and multi-omics integration with the same sepsis cohort.
+- [Multi-omics Data Analysis](https://github.com/Multiomics-Analytics-Group/course_multi-omics_analysis): the reference course for this module. Proteomics, metabolomics and multi-omics integration (SNF, MOFA, networks) with the same sepsis cohort.
 
 ## Acknowledgements
 
-This module was developed by the [Multi-omics Network Analytics (MoNA) group](https://multiomics-analytics-group.github.io/) at DTU Health Tech for the course 27200 Data-driven Bioengineering. We thank He *et al.* for making both omics layers of their cohort publicly available.
+This module was developed by the [Multi-omics Network Analytics (MoNA) group](https://multiomics-analytics-group.github.io/) at DTU Health Tech for the course 27200 Data-driven Bioengineering, using the [Multi-omics Data Analysis](https://github.com/Multiomics-Analytics-Group/course_multi-omics_analysis) course as its reference. We thank He *et al.* for making both omics layers of their cohort publicly available.
 
 ## License
 
